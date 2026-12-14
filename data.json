@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "en": "All",
+      "ja": "すべて",
+      "zh": "全部"
+    },
+    {
+      "id": "food",
+      "en": "Food",
+      "ja": "グルメ",
+      "zh": "美食"
+    },
+    {
+      "id": "shopping",
+      "en": "Shopping",
+      "ja": "ショッピング",
+      "zh": "购物"
+    },
+    {
+      "id": "beauty",
+      "en": "Beauty",
+      "ja": "美容",
+      "zh": "美妆"
+    },
+    {
+      "id": "spots",
+      "en": "Spots",
+      "ja": "観光",
+      "zh": "景点"
+    }
+  ],
+  "links": [
+    {
+      "category": "spots",
+      "emoji": "📍",
+      "en": "Explore Korea with Soo",
+      "ja": "Sooと韓国を楽しもう",
+      "zh": "和Soo一起探索韩国",
+      "url": "https://www.instagram.com/korea.with.soo/"
+    },
+    {
+      "category": "food",
+      "emoji": "🍲",
+      "en": "Traditional Korean red bean porridge",
+      "ja": "韓国伝統の小豆粥",
+      "zh": "韩国传统红豆粥",
+      "url": "https://naver.me/GuC3oe3H"
+    },
+    {
+      "category": "shopping",
+      "emoji": "🎀",
+      "en": "NYUNYU Myeongdong",
+      "ja": "ニューニュー明洞",
+      "zh": "NYUNYU 明洞",
+      "url": "https://naver.me/xjYsGiFh"
+    },
+    {
+      "category": "shopping",
+      "emoji": "🕶️",
+      "en": "RECLOW Myeongdong",
+      "ja": "リクロー明洞",
+      "zh": "RECLOW 明洞",
+      "url": "https://naver.me/5Z1626Pi"
+    },
+    {
+      "category": "beauty",
+      "emoji": "💄",
+      "en": "Olive Young Myeongdong Town",
+      "ja": "オリーブヤング明洞タウン",
+      "zh": "Olive Young 明洞 Town",
+      "url": "https://naver.me/GDQgtg4w"
+    },
+    {
+      "category": "beauty",
+      "emoji": "🧴",
+      "en": "Daiso Myeongdong",
+      "ja": "ダイソー明洞",
+      "zh": "大创明洞",
+      "url": "https://naver.me/GlRwPhQW"
+    }
+  ]
+}
